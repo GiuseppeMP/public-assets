@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="902" viewBox="0 0 880 902" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Intelligent delegation workflow</title><desc id="description">Local-first routing with a separate human decision for each cloud request.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#54677b"/></marker></defs>
+<rect x="1" y="1" width="878" height="900" rx="18" fill="#f5f8fc" stroke="#b7c5d3"/>
+<text x="32" y="39" font-size="29" fill="#142d49" font-weight="700">Intelligent delegation workflow</text>
+<text x="33" y="67" font-size="16" fill="#33475c" font-weight="400">Local-first routing with a separate human decision for each cloud request.</text>
+<rect x="42" y="98" width="378" height="82" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="56" y="111" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(62 117) scale(.83)" d="M3 8h18v13H3z M12 8V3m-3 11h1m4 0h1m-6 4h6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="133" font-size="19" fill="#2454aa" font-weight="700">Principal agent</text>
+<text x="59" y="163" font-size="16" fill="#33475c" font-weight="400">Receives the user request and owns the task.</text>
+<rect x="42" y="213" width="378" height="88" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="56" y="226" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(62 232) scale(.83)" d="M4 20v-4q0-5 5-5h5q5 0 5-5V3m-4 4 4-4 4 4M4 16V4m-3 3 3-3 3 3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="248" font-size="19" fill="#2454aa" font-weight="700">Suitable for delegation?</text>
+<text x="59" y="278" font-size="16" fill="#33475c" font-weight="400">Bounded, safe to share and verifiable?</text>
+<rect x="460" y="213" width="378" height="88" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="474" y="226" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(480 232) scale(.83)" d="M8 6l-6 6 6 6m8-12 6 6-6 6m-3-15-3 18" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516" y="248" font-size="19" fill="#2454aa" font-weight="700">Unsuitable → Execute directly</text>
+<text x="477" y="278" font-size="16" fill="#33475c" font-weight="400">Use source records or deterministic checks.</text>
+<rect x="42" y="335" width="378" height="110" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="56" y="348" width="32" height="32" rx="8" fill="#6f49a2" stroke="#6f49a2"/>
+<path transform="translate(62 354) scale(.83)" d="M3 6c0-5 18-5 18 0s-18 5-18 0zm0 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="370" font-size="19" fill="#6f49a2" font-weight="700">Select a local model</text>
+<text x="59" y="400" font-size="16" fill="#33475c" font-weight="400">Use adequate category evidence: accuracy,</text>
+<text x="59" y="422" font-size="16" fill="#33475c" font-weight="400">then latency. Otherwise use the default.</text>
+<rect x="42" y="479" width="378" height="90" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="56" y="492" width="32" height="32" rx="8" fill="#246844" stroke="#246844"/>
+<path transform="translate(62 498) scale(.83)" d="M3 4h18v7H3z M3 14h18v7H3z M6 7h2m-2 10h2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="514" font-size="19" fill="#246844" font-weight="700">Local worker available?</text>
+<text x="59" y="544" font-size="16" fill="#33475c" font-weight="400">Check suitability and Linux availability.</text>
+<rect x="460" y="479" width="378" height="90" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="474" y="492" width="32" height="32" rx="8" fill="#92550b" stroke="#92550b"/>
+<path transform="translate(480 498) scale(.83)" d="M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0v3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516" y="514" font-size="19" fill="#92550b" font-weight="700">Unavailable → Seek consent</text>
+<text x="477" y="544" font-size="16" fill="#33475c" font-weight="400">Show exact data, destination and limits.</text>
+<rect x="42" y="607" width="378" height="85" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="56" y="620" width="32" height="32" rx="8" fill="#246844" stroke="#246844"/>
+<path transform="translate(62 626) scale(.83)" d="M3 4h18v7H3z M3 14h18v7H3z M6 7h2m-2 10h2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="642" font-size="19" fill="#246844" font-weight="700">Available → Local inference</text>
+<text x="59" y="672" font-size="16" fill="#33475c" font-weight="400">ask_local returns an untrusted response.</text>
+<rect x="460" y="607" width="378" height="85" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="474" y="620" width="32" height="32" rx="8" fill="#92550b" stroke="#92550b"/>
+<path transform="translate(480 626) scale(.83)" d="M5 19a5 5 0 0 1 0-10 7 7 0 0 1 13-1 6 6 0 0 1 0 11z" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516" y="642" font-size="19" fill="#92550b" font-weight="700">Approved → Cloud inference</text>
+<text x="477" y="672" font-size="16" fill="#33475c" font-weight="400">ask_cloud requires per-call authorization.</text>
+<rect x="42" y="729" width="378" height="85" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="56" y="742" width="32" height="32" rx="8" fill="#086b80" stroke="#086b80"/>
+<path transform="translate(62 748) scale(.83)" d="M3 12l6 6L21 5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="764" font-size="19" fill="#086b80" font-weight="700">Verify worker response</text>
+<text x="59" y="794" font-size="16" fill="#33475c" font-weight="400">Check claims against source or tests.</text>
+<rect x="460" y="729" width="378" height="85" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="474" y="742" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(480 748) scale(.83)" d="M8 6l-6 6 6 6m8-12 6 6-6 6m-3-15-3 18" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="516" y="764" font-size="19" fill="#2454aa" font-weight="700">Execute directly</text>
+<text x="477" y="794" font-size="16" fill="#33475c" font-weight="400">Consent denied or response fails verification.</text>
+<rect x="220" y="844" width="440" height="44" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="234" y="857" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(240 863) scale(.83)" d="M3 12l6 6L21 5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="276" y="879" font-size="19" fill="#2454aa" font-weight="700">Return verified result or limits</text>
+<path d="M231 180 L231 212" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M231 301 L231 334" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M231 445 L231 478" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M231 569 L231 606" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M231 692 L231 728" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M420 255 L459 255" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M420 524 L459 524" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M649 569 L649 606" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M649 692 L649 710 L315 710 L315 728" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M838 523 L863 523 L863 771 L839 771" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M420 776 L459 776" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M231 814 L231 843" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M649 814 L649 843" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M838 251 L872 251 L872 866 L661 866" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</svg>

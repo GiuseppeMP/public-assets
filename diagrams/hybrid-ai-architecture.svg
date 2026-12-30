@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="972" viewBox="0 0 880 972" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Hybrid AI architecture</title><desc id="description">The principal owns the task. Workers receive a bounded prompt and return untrusted text.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#54677b"/></marker></defs>
+<rect x="1" y="1" width="878" height="970" rx="18" fill="#f5f8fc" stroke="#b7c5d3"/>
+<text x="32" y="39" font-size="29" fill="#142d49" font-weight="700">Hybrid AI architecture</text>
+<text x="33" y="67" font-size="16" fill="#33475c" font-weight="400">The principal owns the task. Workers receive a bounded prompt and return untrusted text.</text>
+<rect x="23" y="92" width="834" height="465" rx="12" fill="#eaf0f8" stroke="#bdcbdc"/>
+<text x="43" y="119" font-size="14" fill="#45586a" font-weight="700">MAIN WORKSTATION   /   MACBOOK PRO M3 MAX</text>
+<rect x="44" y="139" width="220" height="72" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="58" y="152" width="32" height="32" rx="8" fill="#45586a" stroke="#45586a"/>
+<path transform="translate(64 158) scale(.83)" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 22v-2a8 7 0 0 1 16 0v2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="174" font-size="19" fill="#45586a" font-weight="700">Human operator</text>
+<rect x="326" y="139" width="498" height="72" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="340" y="152" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(346 158) scale(.83)" d="M3 8h18v13H3z M12 8V3m-3 11h1m4 0h1m-6 4h6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="382" y="174" font-size="19" fill="#2454aa" font-weight="700">Codex principal agent</text>
+<text x="343" y="204" font-size="16" fill="#33475c" font-weight="400">Owns context, execution and verification.</text>
+<path d="M264 175 L325 175" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="44" y="248" width="220" height="98" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="58" y="261" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(64 267) scale(.83)" d="M8 6l-6 6 6 6m8-12 6 6-6 6m-3-15-3 18" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="283" font-size="19" fill="#2454aa" font-weight="700">Direct execution</text>
+<text x="61" y="313" font-size="16" fill="#33475c" font-weight="400">Codex handles the task</text>
+<text x="61" y="335" font-size="16" fill="#33475c" font-weight="400">and checks the result.</text>
+<rect x="326" y="248" width="498" height="98" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="340" y="261" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(346 267) scale(.83)" d="M4 20v-4q0-5 5-5h5q5 0 5-5V3m-4 4 4-4 4 4M4 16V4m-3 3 3-3 3 3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="382" y="283" font-size="19" fill="#2454aa" font-weight="700">Delegation skill</text>
+<text x="343" y="313" font-size="16" fill="#33475c" font-weight="400">Assess suitability and select a local model</text>
+<text x="343" y="335" font-size="16" fill="#33475c" font-weight="400">using benchmark evidence when adequate.</text>
+<path d="M575 211 L575 247" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M326 287 L265 287" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="44" y="379" width="220" height="151" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="58" y="392" width="32" height="32" rx="8" fill="#6f49a2" stroke="#6f49a2"/>
+<path transform="translate(64 398) scale(.83)" d="M3 6c0-5 18-5 18 0s-18 5-18 0zm0 0v12c0 5 18 5 18 0V6M3 12c0 5 18 5 18 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="414" font-size="19" fill="#6f49a2" font-weight="700">Stored evidence</text>
+<text x="61" y="444" font-size="16" fill="#33475c" font-weight="400">SQLite usage telemetry</text>
+<text x="61" y="466" font-size="16" fill="#33475c" font-weight="400">JSON capability profiles</text>
+<text x="61" y="488" font-size="16" fill="#33475c" font-weight="400">from local benchmarks.</text>
+<rect x="326" y="379" width="498" height="151" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="340" y="392" width="32" height="32" rx="8" fill="#086b80" stroke="#086b80"/>
+<path transform="translate(346 398) scale(.83)" d="M3 4h18v7H3z M3 14h18v7H3z M6 7h2m-2 10h2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="382" y="414" font-size="19" fill="#086b80" font-weight="700">AI Worker MCP</text>
+<text x="343" y="444" font-size="16" fill="#33475c" font-weight="400">Python 3.12  /  MCP SDK  /  STDIO</text>
+<text x="343" y="466" font-size="16" fill="#33475c" font-weight="400">health_check   ·   list_models   ·   usage_stats</text>
+<text x="343" y="488" font-size="16" fill="#33475c" font-weight="400">ask_local   ·   ask_cloud</text>
+<path d="M575 346 L575 378" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M326 459 L265 459" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="44" y="596" width="372" height="89" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="58" y="609" width="32" height="32" rx="8" fill="#246844" stroke="#246844"/>
+<path transform="translate(64 615) scale(.83)" d="M4 20v-4q0-5 5-5h5q5 0 5-5V3m-4 4 4-4 4 4M4 16V4m-3 3 3-3 3 3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="631" font-size="19" fill="#246844" font-weight="700">Local route</text>
+<text x="61" y="661" font-size="16" fill="#33475c" font-weight="400">127.0.0.1:11435  →  SSH tunnel</text>
+<rect x="464" y="596" width="372" height="89" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="478" y="609" width="32" height="32" rx="8" fill="#92550b" stroke="#92550b"/>
+<path transform="translate(484 615) scale(.83)" d="M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0v3" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="631" font-size="19" fill="#92550b" font-weight="700">Human consent required</text>
+<text x="481" y="661" font-size="16" fill="#33475c" font-weight="400">Approve exact prompt and model per call.</text>
+<path d="M450 530 L450 572 L230 572 L230 595" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M650 530 L650 595" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="44" y="715" width="372" height="154" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="58" y="728" width="32" height="32" rx="8" fill="#246844" stroke="#246844"/>
+<path transform="translate(64 734) scale(.83)" d="M3 4h18v7H3z M3 14h18v7H3z M6 7h2m-2 10h2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="750" font-size="19" fill="#246844" font-weight="700">Linux workstation</text>
+<text x="61" y="780" font-size="16" fill="#33475c" font-weight="400">Ollama ROCm  ·  RX 9070 XT (AMD)</text>
+<text x="61" y="802" font-size="16" fill="#33475c" font-weight="400">16 GB VRAM  ·  48 GB RAM</text>
+<text x="61" y="824" font-size="16" fill="#33475c" font-weight="400">Gemma 4 12B  ·  Qwen3.5 9B</text>
+<text x="61" y="846" font-size="16" fill="#33475c" font-weight="400">Qwen2.5 Coder 7B  ·  MiMo V2.6 9B</text>
+<rect x="464" y="715" width="372" height="154" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="478" y="728" width="32" height="32" rx="8" fill="#92550b" stroke="#92550b"/>
+<path transform="translate(484 734) scale(.83)" d="M5 19a5 5 0 0 1 0-10 7 7 0 0 1 13-1 6 6 0 0 1 0 11z" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="750" font-size="19" fill="#92550b" font-weight="700">Ollama Cloud Pro</text>
+<text x="481" y="780" font-size="16" fill="#33475c" font-weight="400">Via Mac gateway at 127.0.0.1:11434</text>
+<text x="481" y="802" font-size="16" fill="#33475c" font-weight="400">Discover available models with list_models.</text>
+<text x="481" y="824" font-size="16" fill="#33475c" font-weight="400">Default: deepseek-v4.1-flash:cloud</text>
+<text x="481" y="846" font-size="16" fill="#33475c" font-weight="400">Catalog example: ministral-3:14b:cloud</text>
+<path d="M230 685 L230 714" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M650 685 L650 714" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="175" y="903" width="530" height="48" rx="12" fill="#fff" stroke="#b7c5d3"/>
+<rect x="189" y="916" width="32" height="32" rx="8" fill="#2454aa" stroke="#2454aa"/>
+<path transform="translate(195 922) scale(.83)" d="M3 12l6 6L21 5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="231" y="938" font-size="19" fill="#2454aa" font-weight="700">Codex verifies the response → Final result</text>
+<path d="M230 869 L230 902" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M650 869 L650 902" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M44 297 L32 297 L32 927 L174 927" fill="none" stroke="#54677b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</svg>
